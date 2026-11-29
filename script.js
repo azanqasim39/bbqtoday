@@ -292,7 +292,7 @@ function initEmberCanvas() {
       ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
       ctx.fillStyle = this.color + this.alpha + ')';
       ctx.shadowBlur = 8;
-      ctx.shadowColor = 'rgba(245, 158, 11, 0.8)';
+      ctx.shadowColor = 'rgba(229, 169, 60, 0.75)';
       ctx.fill();
     }
   }
@@ -333,9 +333,9 @@ function updateLiveStatus() {
     el.style.borderColor = 'rgba(34, 197, 94, 0.4)';
     el.style.color = '#4ade80';
   } else {
-    el.innerHTML = `<span class="status-dot" style="background:#f59e0b;box-shadow:0 0 8px #f59e0b;"></span><span class="status-text">Opens at 12:00 PM Daily</span>`;
-    el.style.borderColor = 'rgba(245, 158, 11, 0.4)';
-    el.style.color = '#fbbf24';
+    el.innerHTML = `<span class="status-dot" style="background:#E5A93C;box-shadow:0 0 8px #E5A93C;"></span><span class="status-text">Opens at 12:00 PM Daily</span>`;
+    el.style.borderColor = 'rgba(229, 169, 60, 0.4)';
+    el.style.color = '#F2C063';
   }
 }
 
